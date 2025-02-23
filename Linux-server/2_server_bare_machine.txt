@@ -1,0 +1,56 @@
+1. Download the Linux Server ISO file.
+------------------------------------------------------------------
+
+2. Create a Bootable USB Drive
+   - Use a tool like `Rufus` (Windows)
+   - `Etcher` (Linux/Mac) 
+------------------------------------------------------------------
+
+3. Boot from the USB Drive
+   - Insert the bootable USB drive into the bare machine.
+   - Restart the machine and enter the BIOS/UEFI settings
+   - Change the boot order to prioritize the USB drive.
+------------------------------------------------------------------
+
+4. Start the Installation Process
+   - Save the BIOS/UEFI settings and restart the machine.
+   - The machine should boot from the USB drive and start the Linux server installation process.
+------------------------------------------------------------------
+
+5. Follow the Installation Wizard
+   - Select the language and keyboard layout.
+   - Choose the installation type 
+   - Partition the disk as needed 
+------------------------------------------------------------------
+
+6. Configure the Server
+   - Set the hostname for the server.
+   - Create a user account and set a password.
+   - Configure network settings (DHCP or static IP).
+   - Select any additional software packages you want to install 
+------------------------------------------------------------------
+
+7. Complete the Installation
+   - Review the installation summary and start the installation.
+   - Wait for the installation to complete.
+   - Once the installation is complete, remove the USB drive.
+   - Reboot the machine.
+------------------------------------------------------------------
+
+8. Post-Installation Configuration
+    - Log in with the user account created during installation.
+    - Update the package repository and install any available updates:
+    - Configure any additional services and settings as needed.
+------------------------------------------------------------------
+
+9. get the IP address of the server
+    - Use the `ip a` command to find the IP address of the server.
+    - Note the IP address for future reference.
+------------------------------------------------------------------
+
+10. ssh into the server
+    - Open a terminal on your local machine.
+    - Use the `ssh` command to connect to the server:
+      `ssh username@server_ip_address`
+    - Enter the password when prompted.
+------------------------------------------------------------------

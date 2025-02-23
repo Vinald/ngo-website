@@ -1,0 +1,12 @@
+ssh into a linux server
+----------------------------------------------------
+
+Get the IP address of the server you want to connect to.
+    Open a terminal on server
+    Linux - Run `ip addr show` or `ip a`
+
+----------------------------------------------------
+
+Open a terminal on client and run the following command:
+    ssh username@ip_address
+    password: password
