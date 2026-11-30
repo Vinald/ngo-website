@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="assets/logo/favicon.png" />
+<link rel="apple-touch-icon" href="assets/logo/favicon.png" />
+<title>Resources: Vinald</title>
+<meta name="description" content="Notes, case studies, and project updates from Vinald." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logo/vinald-logo-navy.png" alt="" style="height:40px;width:auto;display:block;" />
+      </span>
+    </a>
+    <nav class="nav-primary" id="primary-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="resources.html" aria-current="page">Resources</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary nav-cta">Work with me</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-primary">Work with me</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Consistent dark photo-overlay page header, same treatment as every other inner page. -->
+  <header class="page-header">
+    <div class="container">
+      <p class="kicker" style="color:var(--color-gold-400);">Vinald resources</p>
+      <h1>Resources</h1>
+      <p>Notes on how projects got built, case studies from finished work, and the occasional update on what I'm learning.</p>
+    </div>
+  </header>
+
+  <!-- ===================== TABS ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="resource-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <label class="sr-only" for="resource-search-input">Search resources</label>
+        <input type="search" id="resource-search-input" placeholder="Search notes, case studies, updates…" data-resource-search />
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn is-active" data-tab="panel-publications">Notes &amp; Writing</button>
+        <button class="tab-btn" data-tab="panel-reports">Case Studies</button>
+        <button class="tab-btn" data-tab="panel-newsletters">Updates</button>
+        <button class="tab-btn" data-tab="panel-stories">Behind the Build</button>
+      </div>
+
+      <div id="panel-publications" class="tab-panel is-active">
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>Scoping a product before writing a line of code</h4>
+            <p>Why the first week of a project is spent on the problem, not the stack, and how that saves months later.</p>
+            <div class="pub-meta">
+              <span>Notes</span>
+              <a href="#" class="btn-ghost">Read online</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>Where automation actually pays for itself</h4>
+            <p>A look at the repetitive workflows worth automating first, and which ones aren't worth the engineering time.</p>
+            <div class="pub-meta">
+              <span>Notes</span>
+              <a href="#" class="btn-ghost">Read online</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>Designing for offline-first from day one</h4>
+            <p>Notes on the local-storage and sync strategy that keeps a mobile app usable with no signal at all.</p>
+            <div class="pub-meta">
+              <span>Notes</span>
+              <a href="#" class="btn-ghost">Read online</a>
+            </div>
+          </div>
+        </div>
+        <p class="empty-state" hidden>No notes match your search.</p>
+      </div>
+
+      <div id="panel-reports" class="tab-panel">
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>Operations Web Platform: case study</h4>
+            <p>How a full-stack platform replaced five spreadsheets and cut monthly reporting time by 90%.</p>
+            <div class="pub-meta">
+              <a href="project-platform.html" class="btn-ghost">Read case study</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>Field Service Mobile App: case study</h4>
+            <p>Building an offline-first app for a team that couldn't rely on signal in the field.</p>
+            <div class="pub-meta">
+              <a href="project-mobile-app.html" class="btn-ghost">Read case study</a>
+            </div>
+          </div>
+        </div>
+        <p class="empty-state" hidden>No case studies match your search.</p>
+      </div>
+
+      <div id="panel-newsletters" class="tab-panel">
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>January 2026: new project, new tools</h4>
+            <p>A look at what's in progress this quarter and a couple of new tools I've been using.</p>
+            <div class="pub-meta">
+              <a href="#" class="btn-ghost">Read update</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>December 2025: closing out the automation suite</h4>
+            <p>Wrapping up a workflow automation project and what I'd do differently next time.</p>
+            <div class="pub-meta">
+              <a href="#" class="btn-ghost">Read update</a>
+            </div>
+          </div>
+        </div>
+        <p class="empty-state" hidden>No updates match your search.</p>
+      </div>
+
+      <div id="panel-stories" class="tab-panel">
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>Shipping a connected device: lessons from the IoT build</h4>
+            <p>Notes on bridging firmware, a backend, and a dashboard into one system that stays reliable outside a lab.</p>
+            <div class="pub-meta">
+              <a href="project-iot.html" class="btn-ghost">Read full story</a>
+            </div>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
+          </div>
+          <div style="flex:1;">
+            <h4>How a workflow automation suite earned back a full day a week</h4>
+            <p>Scheduled jobs and a small dashboard replaced a process that used to eat a full day every week.</p>
+            <div class="pub-meta">
+              <a href="project-automation.html" class="btn-ghost">Read full story</a>
+            </div>
+          </div>
+        </div>
+        <p class="empty-state" hidden>No stories match your search.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-tint">
+    <div class="container">
+      <div class="cta-banner reveal" style="background:var(--color-white);">
+        <div>
+          <p class="kicker">Looking for something specific?</p>
+          <h2 class="mt-0">Get in touch directly.</h2>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="contact.html" class="btn btn-primary">Contact me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<section class="newsletter-bar">
+  <div class="container">
+    <div>
+      <h3>Stay updated on new builds</h3>
+      <p>Occasional notes on new projects and what I'm learning while building them.</p>
+    </div>
+    <form class="newsletter-form" data-prototype>
+      <label class="sr-only" for="newsletter-email">Email address</label>
+      <input id="newsletter-email" type="email" placeholder="Enter your email address" required />
+      <button type="submit" class="btn btn-gold">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true" style="height:28px;">
+            <img src="assets/logo/vinald-logo-white.png" alt="Vinald" style="height:28px;width:auto;display:block;" />
+          </span>
+        </div>
+        <p>Ideas to life &mdash; software, platforms, and products built by Okiror Samuel Vinald.</p>
+        <div class="social-row">
+          <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5H16l.5-3.2h-3V8.4c0-.93.26-1.56 1.6-1.56H16.6V4.14C16.3 4.1 15.3 4 14.1 4c-2.5 0-4.2 1.5-4.2 4.3v2h-2.6v3.2h2.6V21h3.6Z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H4.56V19h2.38V8.5ZM5.75 7.4a1.38 1.38 0 1 0 0-2.76 1.38 1.38 0 0 0 0 2.76ZM19.44 19h-2.37v-5.6c0-1.34-.48-2.25-1.68-2.25-.92 0-1.46.62-1.7 1.22-.09.21-.11.5-.11.8V19H11.2s.03-9.6 0-10.5h2.38v1.49c.31-.49.88-1.18 2.14-1.18 1.56 0 2.72 1.02 2.72 3.2V19Z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="M10.5 9.5v5l4.5-2.5-4.5-2.5Z" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.77 13.5L3 21l4.65-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 9.5c0 3.5 2.5 6 6 6 .6 0 1-.5.8-1.1l-.4-1a.9.9 0 0 0-1-.5l-1 .3a4.6 4.6 0 0 1-2.1-2.1l.3-1a.9.9 0 0 0-.5-1l-1-.4c-.6-.2-1.1.2-1.1.8Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>About</h5>
+        <ul>
+          <li><a href="about.html">Who I am</a></li>
+          <li><a href="about.html">How I work</a></li>
+          <li><a href="about.html">Skills &amp; tools</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Product design &amp; strategy</a></li>
+          <li><a href="services.html">Software development</a></li>
+          <li><a href="services.html">Support &amp; scaling</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Projects</h5>
+        <ul>
+          <li><a href="project-platform.html">Web platform</a></li>
+          <li><a href="project-mobile-app.html">Mobile app</a></li>
+          <li><a href="project-automation.html">Automation tooling</a></li>
+          <li><a href="project-iot.html">Connected hardware</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="resources.html">Notes &amp; writing</a></li>
+          <li><a href="resources.html">Case studies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Get in touch</h5>
+        <p>Based in Kampala, Uganda<br/>+256 757 684 309<br/>okiror1vinald@gmail.com</p>
+        <p style="margin-top: var(--sp-3);"><a href="contact.html">Contact me &rarr;</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2026 Vinald. All rights reserved.</p>
+      <div style="display:flex; gap: var(--sp-5);">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">
+  <svg class="back-to-top-ring" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="ring-track" cx="24" cy="24" r="21"/>
+    <circle class="ring-progress" cx="24" cy="24" r="21"/>
+  </svg>
+  <svg class="back-to-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
