@@ -4,6 +4,12 @@ This is the personal website of Okiror Samuel Vinald, a computer engineer
 building software under the name Vinald ("Ideas to Life"). It is a static
 HTML/CSS/JS site, no build step or framework.
 
+## Screenshots
+
+| Home | Projects | About |
+|---|---|---|
+| ![Home page](assets/screenshots/home.jpg) | ![Projects page](assets/screenshots/projects.jpg) | ![About page](assets/screenshots/about.jpg) |
+
 ## Preview it
 
 From this folder, run a local static server and open it in a browser:
